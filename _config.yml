@@ -1,0 +1,13 @@
+title: Aftermath
+description: My journals in the aftermath.
+theme: minima
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+exclude:
+  - README.md
+  - templates/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
